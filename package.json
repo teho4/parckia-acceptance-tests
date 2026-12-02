@@ -1,0 +1,13 @@
+{
+  "name": "parckia-acceptance-tests",
+  "version": "1.0.0",
+  "description": "Pruebas de aceptacion BDD en Gherkin para el proyecto ParckIA",
+  "private": true,
+  "scripts": {
+    "test:dry-run": "cucumber-js features/**/*.feature --dry-run",
+    "test": "cucumber-js features/**/*.feature"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0"
+  }
+}
